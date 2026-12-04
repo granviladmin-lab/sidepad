@@ -1,0 +1,73 @@
+{
+  "title": "Sidepad",
+  "theme": "dots",
+  "weather": { "lat": null, "lon": null, "name": "", "units": "fahrenheit" },
+  "pages": [
+    {
+      "name": "Home",
+      "items": [
+        { "id": "clock", "widget": "clock", "w": 3, "h": 2 },
+        { "id": "media", "widget": "nowplaying", "w": 3, "h": 2 },
+        { "id": "prev", "label": "Previous", "icon": "prev", "do": { "builtin": "media.prev" } },
+        { "id": "play", "label": "Play / Pause", "icon": "play", "do": { "builtin": "media.playpause" } },
+        { "id": "next", "label": "Next", "icon": "next", "do": { "builtin": "media.next" } },
+        { "id": "voldown", "label": "Volume -", "icon": "voldown", "do": { "builtin": "volume.down" } },
+        { "id": "volup", "label": "Volume +", "icon": "volup", "do": { "builtin": "volume.up" } },
+        { "id": "mute", "label": "Mute", "icon": "mute", "do": { "builtin": "volume.mute" } },
+        { "id": "mic", "label": "Mic", "icon": "mic", "do": { "builtin": "mic.mute" } },
+        { "id": "shot", "label": "Screenshot", "icon": "camera", "do": { "cmd": ["omarchy-capture-screenshot"] } },
+        { "id": "lock", "label": "Lock", "icon": "lock", "do": { "cmd": ["omarchy-system-lock"] } },
+        { "id": "system", "widget": "system", "w": 3 }
+      ]
+    },
+    {
+      "name": "Apps",
+      "items": [
+        { "id": "browser", "label": "Browser", "icon": "globe", "do": { "cmd": ["omarchy-launch-browser"] } },
+        { "id": "term", "label": "Terminal", "icon": "terminal", "do": { "cmd": ["omarchy-launch-terminal"] } },
+        { "id": "files", "label": "Files", "icon": "folder", "do": { "cmd": ["omarchy-launch-nautilus"] } },
+        { "id": "editor", "label": "Editor", "icon": "code", "do": { "cmd": ["omarchy-launch-editor"] } },
+        { "id": "spotify", "label": "Spotify", "icon": "music", "do": { "cmd": ["omarchy-launch-spotify"] } },
+        { "id": "ytmusic", "label": "YouTube Music", "icon": "tv", "do": { "url": "https://music.youtube.com" } },
+        { "id": "gmail", "label": "Gmail", "icon": "mail", "do": { "url": "https://mail.google.com" } },
+        { "id": "cal", "label": "Calendar", "icon": "calendar", "do": { "url": "https://calendar.google.com" } },
+        { "id": "youtube", "label": "YouTube", "icon": "video", "do": { "url": "https://www.youtube.com" } },
+        { "id": "claude", "label": "Claude", "icon": "chat", "do": { "url": "https://claude.ai" } },
+        { "id": "github", "label": "GitHub", "icon": "branch", "do": { "url": "https://github.com" } },
+        { "id": "weather", "widget": "weather", "w": 1 }
+      ]
+    },
+    {
+      "name": "Desk",
+      "items": [
+        { "id": "ws1", "label": "Workspace 1", "icon": "1", "do": { "workspace": 1 } },
+        { "id": "ws2", "label": "Workspace 2", "icon": "2", "do": { "workspace": 2 } },
+        { "id": "ws3", "label": "Workspace 3", "icon": "3", "do": { "workspace": 3 } },
+        { "id": "ws4", "label": "Workspace 4", "icon": "4", "do": { "workspace": 4 } },
+        { "id": "ws5", "label": "Workspace 5", "icon": "5", "do": { "workspace": 5 } },
+        { "id": "ws6", "label": "Workspace 6", "icon": "6", "do": { "workspace": 6 } },
+        { "id": "mv1", "label": "Send window to 1", "icon": "send", "do": { "move_to_workspace": 1 } },
+        { "id": "mv2", "label": "Send window to 2", "icon": "send", "do": { "move_to_workspace": 2 } },
+        { "id": "mv3", "label": "Send window to 3", "icon": "send", "do": { "move_to_workspace": 3 } },
+        { "id": "mv4", "label": "Send window to 4", "icon": "send", "do": { "move_to_workspace": 4 } },
+        { "id": "mv5", "label": "Send window to 5", "icon": "send", "do": { "move_to_workspace": 5 } },
+        { "id": "mv6", "label": "Send window to 6", "icon": "send", "do": { "move_to_workspace": 6 } },
+        { "id": "full", "label": "Fullscreen", "icon": "expand", "do": { "dispatch": "hl.dsp.window.fullscreen({ mode = \"fullscreen\", action = \"toggle\" })" } },
+        { "id": "float", "label": "Float", "icon": "float", "do": { "dispatch": "hl.dsp.window.float({ action = \"toggle\" })" } },
+        { "id": "close", "label": "Close window", "icon": "close", "color": "red", "do": { "dispatch": "hl.dsp.window.close()" } },
+        { "id": "clock2", "widget": "clock", "w": 3 }
+      ]
+    },
+    {
+      "name": "Focus",
+      "items": [
+        { "id": "timer", "widget": "timer", "w": 4, "h": 4 },
+        { "id": "media2", "widget": "nowplaying", "w": 2, "h": 2 },
+        { "id": "play2", "label": "Play / Pause", "icon": "play", "do": { "builtin": "media.playpause" } },
+        { "id": "mic2", "label": "Mic", "icon": "mic", "do": { "builtin": "mic.mute" } },
+        { "id": "voldown2", "label": "Volume -", "icon": "voldown", "do": { "builtin": "volume.down" } },
+        { "id": "volup2", "label": "Volume +", "icon": "volup", "do": { "builtin": "volume.up" } }
+      ]
+    }
+  ]
+}

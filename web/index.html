@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sidepad">
+<meta name="format-detection" content="telephone=no">
+<link rel="apple-touch-icon" href="/icon.png">
+<link rel="stylesheet" href="/app.css">
+<title>Sidepad</title>
+</head>
+<body class="theme-dots">
+<div id="pair" class="screen hidden">
+  <div class="pair-box">
+    <h1>Pair this iPad</h1>
+    <p>Enter the 6-digit code shown on the laptop.<br>No code? Run <code>sidepad code</code> there.</p>
+    <div id="digits" class="digits"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    <div id="pair-msg" class="pair-msg"></div>
+    <div id="keypad" class="keypad"></div>
+  </div>
+</div>
+<div id="pad" class="screen hidden">
+  <div id="grid" class="grid"></div>
+  <div id="tabs" class="tabs"></div>
+</div>
+<div id="settings" class="sheet hidden">
+  <div class="sheet-box">
+    <h2>Settings</h2>
+    <div class="row"><span>Theme</span><div id="themes" class="chips"></div></div>
+    <p class="hint">Add to Home Screen (Share &rarr; Add to Home Screen) to hide Safari's bars.<br>
+    Settings &rarr; Display &amp; Brightness &rarr; Auto-Lock &rarr; Never keeps the pad awake.</p>
+    <div class="row"><button id="reload" class="btn">Reload</button><button id="close-settings" class="btn primary">Done</button></div>
+  </div>
+</div>
+<div id="offline" class="offline hidden">Reconnecting to the laptop&hellip;</div>
+<script src="/app.js"></script>
+</body>
+</html>
